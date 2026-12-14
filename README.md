@@ -68,7 +68,7 @@ unsat
 
 ## 近邻与差异化（如实披露）
 
-调研跑了四轮检索（原始响应 `research/2026-12-14-day48.raw-search-{1,2,3,4}.json`，66 条查询），
+调研跑了四轮检索（原始响应 `research/2026-12-14-day48.raw-search-{1,2,3,4}.json`，45 条查询，另核验 10 个 npm 包名），
 读了 8 个近邻仓库的 README 正文（`research/2026-12-14-day48.readme-stats.json`）：
 
 | 仓库 | 星 | 它做什么 | 它不做什么 |
